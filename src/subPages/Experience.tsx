@@ -14,7 +14,7 @@ const Experience = () => {
           <img className="logo" src={harkerLogo} alt="Harker" />
           <div className="experienceDetails">
             <h3 className="SubTitle">Harker - Software Engineer</h3>
-            <p className="Date">May 2025 - Present | Liverpool</p>
+            <p className="Date">May 2025 - November 2026 | Liverpool</p>
             <p className="Text">
               Developed full-stack features using Go, MongoDB, Next.js and
               TypeScript, including configurable data models, alerts, dashboards
