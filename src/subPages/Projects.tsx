@@ -62,7 +62,7 @@ const Projects = () => {
               history, import status and more.
               <br />
               <br />Launched in 2022, I created the application as my first solo venture, designed
-              both aesthetically and technically by me. Createdusing technologies such as react, postgresql, stripe and cloudflare. 
+              both aesthetically and technically by me. Created using technologies such as react, postgresql, stripe and cloudflare. 
             </p>
           </div>
         </div>
