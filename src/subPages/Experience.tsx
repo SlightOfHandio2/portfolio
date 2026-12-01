@@ -16,7 +16,7 @@ const Experience = () => {
             <h3 className="SubTitle">Harker - Software Engineer</h3>
             <p className="Date">May 2025 - Present | Liverpool</p>
             <p className="Text">
-              Develop full-stack features using Go, MongoDB, Next.js and
+              Developed full-stack features using Go, MongoDB, Next.js and
               TypeScript, including configurable data models, alerts, dashboards
               and reporting.
             </p>
