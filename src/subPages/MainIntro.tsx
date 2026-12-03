@@ -9,7 +9,7 @@ import GitHub from "../images/icons/GitHub.png";
 
 const MainIntro = () => {
   const [text] = useTypewriter({
-    words: ["Mountian Climber", "Car Enthusiast", "Gamer"],
+    words: ["Mountain Climber", "Car Enthusiast", "Gamer"],
     loop: false,
   });
 
@@ -77,7 +77,7 @@ const MainIntro = () => {
           </a>
           <a
             target="_blank"
-            href="https://github.com/SlightOfHandio2"
+            href="https://github.com/OAC22"
             rel="noreferrer"
           >
             <img className="Icon" src={GitHub} alt="" />
@@ -96,7 +96,7 @@ const MainIntro = () => {
           </a>
           <a
             target="_blank"
-            href="https://github.com/SlightOfHandio2"
+            href="https://github.com/OAC22"
             rel="noreferrer"
           >
             <img className="Icon" src={GitHub} alt="" />
